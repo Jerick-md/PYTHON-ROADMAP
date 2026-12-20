@@ -42,7 +42,7 @@ See `Python_DS_to_DE_Roadmap.pdf` for the printable version.
 
 Learn to think in code and write small, working programs.
 
-- [✅] **1. Setup and Python Basics**: variables, data types, operators, input/output, f-strings
+- [X] **1. Setup and Python Basics**: variables, data types, operators, input/output, f-strings
   - Project: **Tip and Bill Splitter** (CLI app)
 - [ ] **2. Control Flow**: if/elif/else, for and while loops, break/continue
   - Project: **Number Guessing Game** plus your own FizzBuzz variation

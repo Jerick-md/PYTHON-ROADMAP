@@ -11,6 +11,8 @@ my_variable = 10 #snake_case
 MYvariable = 20 #camelCase
 MyVariable = 30 #PascalCase, THis my favorite way of declaring a variable because it looks clean and easy to read.
 
+a,b,c = 1,2,3 #You can also declare multiple variables in one line using comma separated values.
+print(f"a: {a}, b: {b}, c: {c}") #Output: a: 1, b: 2, c: 3
 
 # And display the value of the variable using the print() function:
 print(f"my_variable: {my_variable}") #Output: 10

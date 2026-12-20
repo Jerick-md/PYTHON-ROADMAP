@@ -136,9 +136,9 @@ Build reliable, automated systems that move and shape data at scale.
 
 ## Progress Log
 
-| Date | Lesson | Notes |
-|---|---|---|
-|  |  |  |
+| Date       | Lesson       | Notes                  |
+|------------|--------------|------------------------|
+| 20/12/2026 | Basic Python | Introduction to Python |
 
 ---
 

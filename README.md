@@ -44,7 +44,7 @@ Learn to think in code and write small, working programs.
 
 - [X] **1. Setup and Python Basics**: variables, data types, operators, input/output, f-strings
   - Project: **Tip and Bill Splitter** (CLI app)
-- [ ] **2. Control Flow**: if/elif/else, for and while loops, break/continue
+- [X] **2. Control Flow**: if/elif/else, for and while loops, break/continue
   - Project: **Number Guessing Game** plus your own FizzBuzz variation
 - [ ] **3. Data Structures**: lists, tuples, dicts, sets, comprehensions, sorting
   - Project: **Contact Book** (add, search, update, delete)
@@ -136,9 +136,12 @@ Build reliable, automated systems that move and shape data at scale.
 
 ## Progress Log
 
-| Date       | Lesson       | Notes                  |
-|------------|--------------|------------------------|
+## 📅 Learning Progress
+
+| **Date**   | **Lesson**   | **Notes**              |
+| ---------- | ------------ | ---------------------- |
 | 20/12/2026 | Basic Python | Introduction to Python |
+| 21/12/2026 | Control Flow |loops, conditionals, nested loops, break ann continue |
 
 ---
 

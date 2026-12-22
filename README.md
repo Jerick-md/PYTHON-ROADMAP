@@ -140,6 +140,7 @@ Build reliable, automated systems that move and shape data at scale.
 | ---------- | ------------ | ---------------------- |
 | 20/12/2026 | Basic Python | Introduction to Python |
 | 21/12/2026 | Control Flow |loops, conditionals, nested loops, break ann continue |
+| 22/12/2026 | Data Structures | List, Tuple, Set, Dictionary |
 
 ---
 

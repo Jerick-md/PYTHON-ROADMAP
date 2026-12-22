@@ -14,6 +14,17 @@ print(f'AGE: {age}')
 print(f'Degree: {degree}')
 print(f'Mix Value: {mixValue}')
 
+# ADDITIONAL INFO
+# There is a other useful method in list such as len(), sum(), max(), min(), sorted(), in and del
+
+print(len(name)) #output: 4
+print(sum(age))  #output: 110
+print(max(age))  #output: 24
+print(min(age))  #output: 20
+print(sorted(degree)) #output: [1.7, 2.0, 4.9, 8.0]
+print('A' in name) #output: True
+del name[1]
+
 #Accessing a list
 print(name[0]) #output: A
 print(name[1]) #output: B
@@ -50,5 +61,5 @@ newList = name.copy() #output: ['G', 'F', 'E', 'D', 'C', 'A']
 
 print(newList)
  
- 
+
  

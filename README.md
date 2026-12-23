@@ -46,7 +46,7 @@ Learn to think in code and write small, working programs.
   - Project: **Tip and Bill Splitter** (CLI app)
 - [X] **2. Control Flow**: if/elif/else, for and while loops, break/continue
   - Project: **Number Guessing Game** plus your own FizzBuzz variation
-- [ ] **3. Data Structures**: lists, tuples, dicts, sets, comprehensions, sorting
+- [X] **3. Data Structures**: lists, tuples, dicts, sets, comprehensions, sorting
   - Project: **Contact Book** (add, search, update, delete)
 - [ ] **4. Functions and Modules**: arguments, return values, scope, lambda, standard library
   - Project: **Text Analyzer** (word count, top words, longest word)

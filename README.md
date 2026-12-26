@@ -48,7 +48,7 @@ Learn to think in code and write small, working programs.
   - Project: **Number Guessing Game** plus your own FizzBuzz variation
 - [X] **3. Data Structures**: lists, tuples, dicts, sets, comprehensions, sorting
   - Project: **Contact Book** (add, search, update, delete)
-- [ ] **4. Functions and Modules**: arguments, return values, scope, lambda, standard library
+- [X] **4. Functions and Modules**: arguments, return values, scope, lambda, standard library
   - Project: **Text Analyzer** (word count, top words, longest word)
 - [ ] **5. Files and Error Handling**: CSV, JSON, try/except/finally, `with`
   - Project: **Expense Tracker** saved to CSV, with totals per category and month
@@ -142,6 +142,7 @@ Build reliable, automated systems that move and shape data at scale.
 | 21/12/2026 | Control Flow |loops, conditionals, nested loops, break ann continue |
 | 22/12/2026 | Data Structures | List, Tuple, Set, Dictionary |
 | 23/12/2026 | Data Structures | List Comprehension, Contact-Book |
+| 26/12/2026 | Functions and Modules | Function, scope, return type, module libreries, Text-Analyzer |
 
 ---
 
